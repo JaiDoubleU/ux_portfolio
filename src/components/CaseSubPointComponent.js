@@ -14,7 +14,7 @@ function CaseSubPoint({ caseSub, isHalf }) {
                                         <React.Fragment>
                                             <div className="row">
                                                 <div key={index} className="col-lg-5  offset-1 col-10">
-                                                    <h2 className='heading'>{subpoint.heading}</h2>
+                                                    <h4 className='heading'>{subpoint.heading}</h4>
 
                                                     {subpoint.texts.map((text, index) => {
                                                         return (

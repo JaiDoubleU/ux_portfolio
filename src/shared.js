@@ -15,33 +15,33 @@ export const principles = [
     {
         text: "People are Your Biggest Asset",
         subtext: "Harnessing the talent, dedication, and teamwork of individuals is the cornerstone of an anyone's success. ",
-        icon: "images/collaboration.svg"
+        icon: "/images/collaboration.svg"
     },
     {
         text: "Seek First to Understand",
         subtext: "Empathize with and comprehend the perspectives of others before offering solutions or opinions",
-        icon: "images/understanding.svg"
+        icon: "/images/understanding.svg"
     },
     {
         text: "Set Expectations, Then Over Deliver",
         subtext: "Set realistic expectations in everything you do, and then exceed them.",
-        icon: "images/over-deliver.svg"
+        icon: "/images/over-deliver.svg"
     },
     {
         text: "Accessibility is a Requirement",
         subtext: "Ensure accessibility is a key component in every design.",
-        icon: "images/accessibilityFirst.svg"
+        icon: "/images/accessibilityFirst.svg"
     },
     {
         text: "Flexibility is Your Superpower",
         subtext: "Consider different ideas as opportunities for innovation",
-        icon: "images/superpower.svg"
+        icon: "/images/superpower.svg"
     }
 ]
 export const portfolios = [
     {
         id: "Enverus Design System",
-        image: "images/EnverusDesignSystemScreens.png",
+        image: "/images/EnverusDesignSystemScreens.png",
         name: "Enverus Design System",
         tagline: "Some Tagline",
         duration: "Ongoing",
@@ -50,7 +50,7 @@ export const portfolios = [
     },
     {
         id: "RFX Application",
-        image: "images/RFXProjectScreens.png",
+        image: "/images/RFXProjectScreens.png",
         name: "RFX Document Management",
         tagline: "Some Tagline",
         duration: "4 months",
@@ -60,7 +60,7 @@ export const portfolios = [
     },
     {
         id: "Solar Sites",
-        image: "images/SolarSitesScreens.png",
+        image: "/images/SolarSitesScreens.png",
         name: "Solar Sites Application",
         desc: "A design for an application that leverages real-time satellite imagery to track progress, provide change detection, and offer geospatial analytics for solar site projects.",
         tagline: "Some Tagline",
@@ -69,7 +69,7 @@ export const portfolios = [
     },
     {
         id: "Enterprise App Redesign",
-        image: "images/case-enterpriseApp-main.png",
+        image: "./images/case-enterpriseApp-main.png",
         name: "Enterprise App Redesign",
         desc: "A design for a navigation system that enables seamless transitions between various existing applications, ultimately enhancing the overall user experience.",
         tagline: "Some Tagline",
@@ -82,7 +82,7 @@ export const works = [
 
     {
         id: "Curtain Menu Navigation",
-        image: "images/NavMenuRedesign.png",
+        image: "/images/NavMenuRedesign.png",
         name: "Application Menu Redesign",
         desc: "Design a comprehensive mega menu, ensuring compatibility with both desktop and mobile platforms, while accommodating numerous links for improved accessibility and user experience.",
         tagline: "Curtain Menu Prototype",
@@ -97,7 +97,7 @@ export const works = [
     },
     {
         id: "Data Element Lengths",
-        image: "images/DataElementLengthsScreens.png",
+        image: "/images/DataElementLengthsScreens.png",
         name: "Decision Making Tool",
         tagline: "A data driven decision making tool for designers ",
         desc: "Streamline the utilization of real data to drive UI decision-making when dealing with unpredictable data element lengths across all screen sizes.",

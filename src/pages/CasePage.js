@@ -24,7 +24,7 @@ function CasePage() {
                                 <h3 className='subpoint__heading mb-5'>{caseStudy.name}</h3>
                                 <p>{caseStudy.tagline}</p>                        
                     </div>
-                    <div className="col-lg-5 offset-1 col-10   text-center ">
+                <div className="col-lg-5 offset-1 col-10   text-center ">
                         <img className='hover_img project__img' src={process.env.PUBLIC_URL  + caseStudy.img} alt={'image of ' + caseStudy.name} />
                     </div>
                 </div>
