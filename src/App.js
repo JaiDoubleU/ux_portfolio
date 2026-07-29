@@ -6,11 +6,15 @@ import ReactGA from 'react-ga4';
 import React, { useEffect } from 'react';
 
 const TRACKING_ID = process.env.REACT_APP_GA_ID;
-ReactGA.initialize(TRACKING_ID);
+if (TRACKING_ID) {
+    ReactGA.initialize(TRACKING_ID);
+}
 
 function App() {
     useEffect(() => {
-        ReactGA.send({ hitType: 'pageview', page: window.location.pathname + window.location.search });
+        if (TRACKING_ID) {
+            ReactGA.send({ hitType: 'pageview', page: window.location.pathname + window.location.search });
+        }
     }, [])
     return (
         <BrowserRouter>
