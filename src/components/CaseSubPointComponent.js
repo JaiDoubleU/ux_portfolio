@@ -44,9 +44,9 @@ function CaseSubPoint({ caseSub, isHalf }) {
                                                         subpoint.links ?
                                                             subpoint.links.map((link, index) => {
                                                                 return (
-                                                                    <li>
-                                                                        <a href='{link.href}' className="project__link" key='{index}' > 
-                                                                            {link.text}                                                                 
+                                                                    <li key={index}>
+                                                                        <a href={link.href} className="project__link" >
+                                                                            {link.text}
                                                                         </a>
                                                                     </li>
                                                                 )
