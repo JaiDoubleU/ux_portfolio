@@ -10,7 +10,7 @@ function AboutPage() {
             
             <div className="row">
                 <div className="about__img offset-1 offset-lg-0 col-lg-5 col-10 order-lg-last p-3">
-                    <img height="200" className="mx-auto d-block" src={process.env.PUBLIC_URL + '/images/profile-img.svg'} alt="about-img" />
+                    <img height="200" className="mx-auto d-block" style={{ borderRadius: '500px' }} src={process.env.PUBLIC_URL + '/images/profilePic3.jpeg'} alt="about-img" />
                 </div>
                 <div className="about__text offset-1 col-lg-6 col-10 ">
                     <p className='page__heading'>{myInfo.aboutPageTitle}</p>

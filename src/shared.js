@@ -41,7 +41,7 @@ export const principles = [
 export const portfolios = [
     {
         id: "Enverus Design System",
-        image: "/images/EnverusDesignSystemScreens.png",
+        image: "images/EnverusDesignSystemScreens.png",
         name: "Enverus Design System",
         tagline: "Building a unified design language that scales across Enverus' entire product suite.",
         duration: "Ongoing",
@@ -50,7 +50,7 @@ export const portfolios = [
     },
     {
         id: "RFX Application",
-        image: "/images/RFXProjectScreens.png",
+        image: "images/RFXProjectScreens.png",
         name: "RFX Document Management",
         tagline: "Streamlining the RFX lifecycle from request creation to supplier evaluation.",
         duration: "4 months",
@@ -60,7 +60,7 @@ export const portfolios = [
     },
     {
         id: "Solar Sites",
-        image: "/images/SolarSitesScreens.png",
+        image: "images/SolarSitesScreens.png",
         name: "Solar Sites Application",
         desc: "A design for an application that leverages real-time satellite imagery to track progress, provide change detection, and offer geospatial analytics for solar site projects.",
         tagline: "Real-time satellite imagery to monitor, manage, and optimize utility-scale solar construction.",
@@ -566,6 +566,12 @@ export const skills = [
             "Enterprise UX", "Design Systems", "Frontend Dev", "User Research", "User Testing", "Agile/Scrum", "Responsive Design", "UX Analytics", "User Centered Design"
         ]
 
+    },
+    {
+        category: "AI",
+        arr: [
+            "Claude","Claude Design", "Claude Code", "Figma Make", "ChatGPT", "ChatGPT Codex", "Custom Design Skills"
+        ]
     },
     {
         category: "Tools",

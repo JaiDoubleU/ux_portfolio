@@ -3,6 +3,8 @@
   box-sizing: border-box;
   font-family:  "Montserrat", sans-serif;
   font-weight: 400;
+  color: #232323;
+  text-rendering: optimizelegibility;
 }
 
 body{
@@ -34,15 +36,15 @@ a,a:hover{
 .page__subheading {
     font-style: normal;
     font-weight: normal;
-    color: #000000;
+    color: #333333;
 }
 
 .page__heading {
   font-family: "Montserrat", sans-serif;
   font-size: 40px;
-  font-weight: 300;
+  font-weight: 400;
   text-align: left;
-  color: #000000;
+  color: #333333;
   line-height: 1.5;
 }
 .img-fluid {
