@@ -2,7 +2,7 @@
 export const myInfo = {
     name: "Jason Shannon",
     firstName: "Jason",
-    introText: "I'm a senior product designer with over two decades of experience shaping the intersection of design and technology. My work has ranged from small startups to Fortune 500 companies, where I've had the opportunity to learn from each project and contribute to designing  meaningful and accessible products that users love. ",
+    introText: "I'm a senior product designer with over two decades of experience shaping the intersection of design and technology. My work has ranged from small startups to Fortune 500 companies, where I've had the opportunity to learn from each project and contribute to designing meaningful and accessible products that users love. ",
     aboutPageTitle: "About Me",
     aboutIntroText: "Throughout my twenty-year journey in user experience design, I've had the privilege of contributing to a variety of projects, from large-scale corporate initiatives to dynamic startups. My role has evolved from creating and implementing design concepts to leading and mentoring design teams at Enverus, always with a focus on enhancing user satisfaction and product usability.",
     aboutIntroText2: "In each of my positions I've held I've embraced the challenge of merging technical proficiency with creative design, aiming to produce engaging and functional user experiences. My efforts have been dedicated to fostering collaboration across teams, refining design processes, and promoting best practices in UX design.",
@@ -43,7 +43,7 @@ export const portfolios = [
         id: "Enverus Design System",
         image: "/images/EnverusDesignSystemScreens.png",
         name: "Enverus Design System",
-        tagline: "Some Tagline",
+        tagline: "Building a unified design language that scales across Enverus' entire product suite.",
         duration: "Ongoing",
         desc: "A cohesive set of guidelines, components, and tools to ensure consistency, efficiency, and scalability across all of Enverus' digital products and services.",
         color: "#271C64",
@@ -52,7 +52,7 @@ export const portfolios = [
         id: "RFX Application",
         image: "/images/RFXProjectScreens.png",
         name: "RFX Document Management",
-        tagline: "Some Tagline",
+        tagline: "Streamlining the RFX lifecycle from request creation to supplier evaluation.",
         duration: "4 months",
         link:"https://design.enverus.com",
         desc: "A design for an application focused on creating, distributing and tracking RFX documents",
@@ -63,7 +63,7 @@ export const portfolios = [
         image: "/images/SolarSitesScreens.png",
         name: "Solar Sites Application",
         desc: "A design for an application that leverages real-time satellite imagery to track progress, provide change detection, and offer geospatial analytics for solar site projects.",
-        tagline: "Some Tagline",
+        tagline: "Real-time satellite imagery to monitor, manage, and optimize utility-scale solar construction.",
         duration: "3 months",
         color: "#271C64",
     },
@@ -72,7 +72,7 @@ export const portfolios = [
         image: "./images/case-enterpriseApp-main.png",
         name: "Enterprise App Redesign",
         desc: "A design for a navigation system that enables seamless transitions between various existing applications, ultimately enhancing the overall user experience.",
-        tagline: "Some Tagline",
+        tagline: "Unifying the navigation experience across a portfolio of acquired enterprise applications.",
         duration: "2 months",
         color: "#271C64",
         shadow: "0px 0px 20px 0px rgba(39,28,100,0.5)",
@@ -238,16 +238,13 @@ export const caseContent = [
                 isHalf: true,
             },
             {
-                name: "Problem",
+                name: "The Goal",
             },
             {
                 name: "Research",
             },
             {
                 name: "Ideation",
-            },
-            {
-                name: "Style",
             },
             {
                 name: "Design",
@@ -361,7 +358,7 @@ export const caseContent = [
                 isHalf: true,
             },
             {
-                name: "Problem",
+                name: "The Goal",
             },
             {
                 name: "Research",
@@ -372,13 +369,6 @@ export const caseContent = [
             {
                 name: "Solution",
             },
-            {
-                name: "Features",
-            },
-            {
-                name: "Results & Takeaways",
-            },
-
         ],
         contents: [
             {
@@ -469,20 +459,17 @@ export const caseContent = [
             },
             {
                 topic: "Solution",
-                heading: "Real-Time Tracking of all phases of construction",                                       
+                heading: "Real-Time Tracking of all phases of construction",
                 texts: [
                     "By providing larger, highly detailed imagery, users can easily detect changes to the project as they navigate between the satellite images",
                 ],
-                img: "/images/case-solarSites-mockup3.png",
             },
-             
-                {
+            {
                 topic: "Solution",
-                heading: "User Access Control",                                       
+                heading: "User Access Control",
                 texts: [
                     "By requiring users to sign in to the application, administrators can control which imagery is displayed to which users.  Users are only allowed to access projects they have permission to see",
                 ],
-                img: "/images/case-solarSites-mockup3.png",
             }
         ]
     },
