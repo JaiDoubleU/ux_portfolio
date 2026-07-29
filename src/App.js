@@ -5,7 +5,7 @@ import RouteChangeTracker from './RouteChangeTracker';
 import ReactGA from 'react-ga4';
 import React, { useEffect } from 'react';
 
-const TRACKING_ID = process.env.REACT_APP_GA_ID;
+const TRACKING_ID = process.env.REACT_APP_GA_ID || 'G-77YRBG4TT5';
 if (TRACKING_ID) {
     ReactGA.initialize(TRACKING_ID);
 }
