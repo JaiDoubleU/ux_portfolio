@@ -207,7 +207,7 @@ export const caseContent = [
                          text: "https://design.enverus.com",
                      },
                      {
-                         href: "https://www.figma.com/file/xifUV3zBPcr8EVGabEedwY/Enverus-Design-System?type=design&node-id=0%3A1&mode=design&t=veHu81IJz03dllyW-1",
+                         href: "https://www.figma.com/design/jxNhrUnfLyeMbkXtp5fwjW/Enverus-Design-System?node-id=0-1&t=wA7V6u4uzbJ46zx6-1",
                          text: "Enverus Figma Design System",
                      }
                 ],
@@ -229,7 +229,7 @@ export const caseContent = [
         table: "/images/table 3.png",
         id: "RFX Application",
         linkName: "View Mockup",
-        linkUrl: "https://www.figma.com/proto/5zGK92hDEAh9NSosqOLCEV/RFX-Concept?page-id=271%3A25473&type=design&node-id=271-25474&viewport=151%2C446%2C0.07&t=bo4jsVWsbJowLej3-1&scaling=min-zoom&starting-point-node-id=271%3A25474&mode=design",
+        linkUrl: "https://www.figma.com/design/5zGK92hDEAh9NSosqOLCEV/RFX-Concept?node-id=0-1&t=3EIEpo6pTqLT89Qk-1",
         role: "Product Designer",
         tagline: "An interactive design created in Figma for presentation at an annual user conference.",
         topics: [
@@ -269,7 +269,6 @@ export const caseContent = [
                 texts: [
                     "Optimize the process of generating, distributing, and tracking RFX documents to create a more efficient and user-friendly experience, ultimately facilitating an easier selection process.",
                 ],
-                img: "/images/c3 p2.png",
             },
             {
                 topic: "Research",
@@ -482,7 +481,7 @@ export const caseContent = [
         company: "Oildex",        
         duration: "1.5 Months",
         linkName: "View Prototype",
-        linkUrl: "https://codepen.io/EnverusUX/project/live/9df4201774e04e3925ab009652910bac",
+        linkUrl: "https://codepen.io/editor/jwshannon/pen/019fb433-943f-7f2e-9d87-0b5a641f0444?panel=false&show=preview",
         role: "Product Designer",
         topics: [
             {

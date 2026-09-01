@@ -71,7 +71,7 @@ function NavbarComp() {
 						<NavLink onClick={hideCollapse} className="nav-link" to="/about">About</NavLink>
 					</NavItem>
 					<NavItem>
-						<NavLink onClick={hideCollapse} className="nav-link" to="/JasonShannonResume.pdf" target='_blank'>Resume</NavLink>
+						<NavLink onClick={hideCollapse} className="nav-link" to="/Jason_Shannon_Resume_2026.pdf" target='_blank'>Resume</NavLink>
 					</NavItem>
 				</Nav>
 			</Collapse>
