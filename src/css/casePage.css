@@ -40,6 +40,15 @@
   white-space: nowrap;
 }
 
+.subpoint__img img {
+  width: 100%;
+}
+
+p.heading {
+  white-space: nowrap;
+  padding: 16px 0 8px 0;
+}
+
 .research {
   margin-bottom: 0px;
 }

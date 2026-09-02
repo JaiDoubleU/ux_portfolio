@@ -235,7 +235,7 @@ export const caseContent = [
         topics: [
             {
                 name: "Overview",
-                isHalf: true,
+                isHalf: false,
             },
             {
                 name: "The Goal",
@@ -254,6 +254,7 @@ export const caseContent = [
             },
         ],
         contents: [
+    
             {
                 topic: "Overview",
                 heading: "The Problem",
@@ -261,7 +262,8 @@ export const caseContent = [
                     "The process for creating, distributing and tracking RFX Documents requires a significant amount of effort.  This is especially true when multiple projects require multiple requests, each having their own deadlines. ",
                     "Moreover, after RFx submissions are received, they are often numerous and inconsistent making them difficult to compare.  The process is outlined in the diagram below."                    
                 ],
-                img: "/images/rfxCase-process.png",
+                img: "/images/rfx-process.svg",
+                bigImg: "/images/rfx-process.svg",
             },
             {
                 topic: "The Goal",
@@ -377,7 +379,7 @@ export const caseContent = [
                       "The current state of affairs in solar project implementation reveals a critical deficiency in the area of monitoring the diverse construction phases of solar sites.",
                     "Stakeholders engaged in these initiatives lack a centralized and accessible platform that utilizes live satellite imagery for monitoring and tracking the diverse construction phases of solar sites. This gap hampers efficient decision-making, timely interventions, and comprehensive project management, leading to potential delays, cost overruns, and suboptimal outcomes in the execution of solar initiatives."
                 ],
-                img: "/images/project-manager.png",
+                img: "/images/project-manager.svg",
             },
             {
                 topic: "The Goal",
